@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.4.3](https://github.com/rancher/terraform-aws-server/compare/v1.4.2...v1.4.3) (2026-04-08)
+
+
+### Bug Fixes
+
+* bump actions/checkout from 4 to 6 ([#123](https://github.com/rancher/terraform-aws-server/issues/123)) ([a2c9345](https://github.com/rancher/terraform-aws-server/commit/a2c9345d22a4d2a9462c26f30ed7561b1804785b))
+* bump actions/github-script from 7 to 8 ([#121](https://github.com/rancher/terraform-aws-server/issues/121)) ([6e76f9f](https://github.com/rancher/terraform-aws-server/commit/6e76f9f99546efd936bcb689de7301ed204ecc28))
+* bump aws-actions/configure-aws-credentials from 4 to 6 ([#125](https://github.com/rancher/terraform-aws-server/issues/125)) ([61d9dea](https://github.com/rancher/terraform-aws-server/commit/61d9deaaa40213d6c74547ae373a12e01713d884))
+
 ## [1.4.2](https://github.com/rancher/terraform-aws-server/compare/v1.4.1...v1.4.2) (2025-05-05)
 
 
